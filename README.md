@@ -80,6 +80,10 @@ Manuscript: [github.com/atharva-chourey-lab/manatee-scar-sheets](https://github.
 
 **Explore the lion brain interactively:** the [project site](https://atharva-chourey-lab.github.io/atharva-chourey-lab/#brain-atlas) includes a browser viewer for the lion MRI with the hippocampus label overlaid (2.02 cm³, against the 4.50 cm³ value cited since 2007), plus rotatable hippocampus and whole-brain surface meshes. Source atlas: Brain Catalogue — Santin, Herbin & Toro (2016), CC BY-NC 4.0.
 
+## Atharva's Tales — the Lab's channel
+[Atharva's Tales](https://www.youtube.com/@atharvas_tales) is the Lab's AI-driven video channel. Its earlier catalogue is private; everything public is new work by the same human–AI collaboration: primary texts read whole — Yoga Vāsiṣṭha, the Nehru Chaudhary interviews and letters, Tagore, Dara Shikoh, the Dhammapada — plus Lab research films built from our own data. Every video carries the Lab's AI-collaboration disclosure, and every narration is transcript-verified against its script before upload.
+Growth is tracked on the [project site](https://atharva-chourey-lab.github.io/atharva-chourey-lab/).
+
 ## Code & tools
 
 Code behind the papers:
