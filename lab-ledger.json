@@ -1,4 +1,19 @@
 {
+ "alphaxiv": {
+  "note": "Visibility layer only — no DOI, not peer review; Zenodo remains the citation of record. Account created 2026-11-29 (Atharva Chourey). Both posted as AI-written, CC BY 4.0, with the lab's human–AI disclosure.",
+  "postings": [
+   {
+    "posted": "2026-11-29",
+    "repo": "lost-atlas",
+    "url": "https://www.alphaxiv.org/abs/2611.histology-mri-neuroanatomy-audit"
+   },
+   {
+    "posted": "2026-11-29",
+    "repo": "marmoset-two-rulers",
+    "url": "https://www.alphaxiv.org/abs/2611.marmoset-hippocampal-fixation-volume"
+   }
+  ]
+ },
  "also_published": [
   {
    "location": "Muse Library artifact, slug: the-correlation-web",
@@ -19,6 +34,15 @@
   "location": "~/workspace/github-dashboard/assets/ (documented in ASSETS.md)",
   "viewer_subject": "Interactive lion-brain viewer on the lab dashboard (NiiVue volume + three.js surfaces)",
   "viewers": 1
+ },
+ "channel_snapshot": {
+  "channel": "Atharva's Tales (@atharvas_tales)",
+  "date": "2026-11-29",
+  "public_videos": 62,
+  "settled_views": 5575,
+  "source": "~/workspace/youtube-atharvas-tales/GROWTH.md (2026-11-29 08:52 PST Studio read)",
+  "subscribers": 942,
+  "top_video": "Nehru–Chaudhary interview on cow slaughter — 1,002 settled views, the channel's first video over 1,000"
  },
  "corrections_and_prior_art": [
   {
@@ -115,13 +139,14 @@
   }
  ],
  "framing": "Independent research lab. A human–AI collaboration: Atharva Chourey works with Lapis (Muse), an AI research partner; all results are framed as the collaboration's.",
- "generated": "2026-11-18",
- "generated_by": "Site-update build, 2026-11-18 (second update): occupancy-second-arm and gyushi-zombie-audit (registered negative) manuscripts published; research-tools code repo published; Goldmine Hunter campaign record extended through Campaign 16 (no new gold; mammal registry exhausted 50/50; tally 3 GOLD / 0 DIAMOND); all counts computed from the live GitHub org (gh repo list atharva-chourey-lab = 27 repos) and the source files, not estimated. Previous: the 2026-11-18 first site-update build (photocopy-chain, fonozoo-reidentification, manatee-scar-sheets; org 24 repos / 16 manuscripts), the consolidation build 2026-11-17 and the 2026-11-17 evening build.",
+ "generated": "2026-11-29",
+ "generated_by": "Site-update build, 2026-11-29: journal-pipeline statuses synced to the Publication Tracker — lost-atlas and marmoset-two-rulers submitted to Brain, Behavior and Evolution 2026-11-27 (BBE-2026-013 / BBE-2026-014, awaiting admin processing); eclipse-radius reworked version submitted to Journal for the History of Astronomy 2026-11-25 (earlier Solar Physics submission desk-rejected 2026-11-25); lags-transcription-audit amendment filed 2026-11-26, back in technical check. Both brain flagships posted live on alphaXiv's AI Track 2026-11-29 (visibility layer; Zenodo remains citation of record). Channel snapshot updated to 2026-11-29 (62 public videos, 5,575 settled views, 942 subscribers; source GROWTH.md). Org totals re-verified live during this build (gh repo list atharva-chourey-lab, 2026-11-29): 28 public repos = 19 manuscript repos + 8 tool/code repos + 1 profile/dashboard repo, matching this ledger. Previous: Site-update build, 2026-11-18 (second update): occupancy-second-arm and gyushi-zombie-audit (registered negative) manuscripts published; research-tools code repo published; Goldmine Hunter campaign record extended through Campaign 16 (no new gold; mammal registry exhausted 50/50; tally 3 GOLD / 0 DIAMOND); all counts computed from the live GitHub org (gh repo list atharva-chourey-lab = 27 repos) and the source files, not estimated. Previous: the 2026-11-18 first site-update build (photocopy-chain, fonozoo-reidentification, manatee-scar-sheets; org 24 repos / 16 manuscripts), the consolidation build 2026-11-17 and the 2026-11-17 evening build.",
  "lab": "Atharva Chourey Lab",
  "org": "atharva-chourey-lab",
  "org_url": "https://github.com/atharva-chourey-lab",
  "papers": [
   {
+   "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.histology-mri-neuroanatomy-audit",
    "category": "Neuroanatomy",
    "concept_doi": "10.5281/zenodo.24409193",
    "doi": "10.5281/zenodo.24409194",
@@ -132,12 +157,12 @@
    "status": "public",
    "submission_package": {
     "location": "~/workspace/papers/submissions/p1-bbe/",
-    "status": "Package prepared 2026-11-17 — PREP ONLY, not submitted",
+    "status": "Submitted 2026-11-27 via ScholarOne — Manuscript ID BBE-2026-013; awaiting admin processing",
     "venue": "Brain, Behavior and Evolution (Oxford Academic)"
    },
    "title": "Shrinkage-corrected histological compilation values average ~1.6× MRI-atlas values: an audit of a comparative neuroanatomy archive",
    "url": "https://github.com/atharva-chourey-lab/lost-atlas",
-   "venue_submitted": false,
+   "venue_submitted": true,
    "zenodo_record": "https://zenodo.org/records/24409194"
   },
   {
@@ -165,9 +190,9 @@
    "repo": "eclipse-radius",
    "status": "public",
    "submission_package": {
-    "location": "~/workspace/papers/submissions/p3-solar-physics/",
-    "status": "Submitted 2026-11-20 via SNAPP (Springer) — Submission ID 55f699e8-9985-46c8-a197-414bb13d022d; at technical-check stage",
-    "venue": "Solar Physics (Springer)"
+    "location": "~/workspace/papers/submissions/p3-jha/",
+    "status": "Reworked version submitted 2026-11-25 to Journal for the History of Astronomy as 'The Baily's-bead solar-radius archive, 1715–2006'; awaiting editorial acknowledgement. Earlier submission to Solar Physics (2026-11-20, ID 55f699e8-9985-46c8-a197-414bb13d022d) was desk-rejected 2026-11-25.",
+    "venue": "Journal for the History of Astronomy (SAGE)"
    },
    "title": "A re-reduction of historical eclipse observations: solar radius 959.494 ± 0.044″ and a 0.98″ disagreement between published estimates for the 1715 eclipse",
    "url": "https://github.com/atharva-chourey-lab/eclipse-radius",
@@ -316,8 +341,10 @@
   },
   {
    "added": "2026-11-17 (site update build)",
+   "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.marmoset-hippocampal-fixation-volume",
    "category": "Neuroanatomy",
    "concept_doi": "10.5281/zenodo.24409373",
+   "corrected_version_doi": "10.5281/zenodo.24613507",
    "doi": "10.5281/zenodo.24409374",
    "headline": "Same brains scanned in vivo and ex vivo (Brain/MINDS, n = 30 pairs): hippocampal formation −21.0% after perfusion fixation (30/30 pairs negative); total labelled gray matter −10.4%; both pre-registered thresholds crossed.",
    "live_on_github": true,
@@ -325,10 +352,14 @@
    "repo": "marmoset-two-rulers",
    "source_build": "~/workspace/brain-scan-comparison/projects/marmoset-pairs/ (PREREGISTRATION.md, RESULTS.md, outputs/)",
    "status": "public",
-   "submission_package": null,
+   "submission_package": {
+    "location": "~/workspace/papers/submissions/marmoset/",
+    "status": "Corrected version submitted 2026-11-27 via ScholarOne — Manuscript ID BBE-2026-014; awaiting admin processing",
+    "venue": "Brain, Behavior and Evolution (Oxford Academic)"
+   },
    "title": "One Brain, Two Rulers: The Hippocampal Formation Measures 21% Smaller After Perfusion Fixation in the Same Marmoset Brains",
    "url": "https://github.com/atharva-chourey-lab/marmoset-two-rulers",
-   "venue_submitted": false,
+   "venue_submitted": true,
    "zenodo_record": "https://zenodo.org/records/24409374"
   },
   {
@@ -440,7 +471,7 @@
    "peer_reviewed": false,
    "repo": "lags-transcription-audit",
    "source_build": "~/workspace/lags-transcription-audit/ (PREREGISTRATION.md + 5 amendments, RESULTS-EXHAUSTED.md, MANUSCRIPT.md)",
-   "status": "Submitted 2026-11-20 via SNAPP (Springer) — Submission ID 3a3c564c-a76a-4551-962b-1f4823095e19; at technical-check stage",
+   "status": "Submitted 2026-11-20 via SNAPP (Springer) — Submission ID 3a3c564c-a76a-4551-962b-1f4823095e19; amendment filed 2026-11-26, back in technical check",
    "submission_package": "~/workspace/submission-packages/lags/",
    "title": "The Transcripts Were Never There: A Full-Pile Audit of the Linguistic Atlas of the Gulf States Web Archive, and a Failed Calibration for ASR Re-Transcription",
    "url": "https://github.com/atharva-chourey-lab/lags-transcription-audit",
@@ -516,6 +547,7 @@
   }
  ],
  "stats": {
+  "alphaxiv_ai_track_postings": 2,
   "campaign_cases_graded": 37,
   "campaign_cases_skipped_under_preregistered_rule": 1,
   "correlation_web_anchors": 133,
@@ -530,22 +562,24 @@
    "firm": 47,
    "probable": 74
   },
-  "manuscripts_awaiting_peer_review": 18,
+  "manuscripts_awaiting_peer_review": 4,
   "manuscripts_in_preparation": 0,
+  "manuscripts_not_submitted": 15,
   "manuscripts_public": 19,
   "manuscripts_registered_negative": 2,
-  "preprints_note": "All 18 manuscripts are public preprints in the lab's GitHub format. None has been submitted to a journal; none is peer-reviewed. Three submission packages are prepared (lost-atlas, eclipse-radius, testability-atlas), each explicitly PREP ONLY.",
+  "pre_registration_deposits_zenodo": 4,
+  "preprints_note": "All 19 manuscripts are public preprints (GitHub + Zenodo DOIs). As of 2026-11-29, four are submitted to journals and in their pipelines (lost-atlas BBE-2026-013 and marmoset-two-rulers BBE-2026-014 at Brain, Behavior and Evolution; eclipse-radius, reworked, at Journal for the History of Astronomy; lags-transcription-audit at Language Resources and Evaluation, amendment filed 2026-11-26). None is peer-reviewed yet. The two brain flagships are also live on alphaXiv's AI Track — a visibility layer with no DOI; Zenodo remains the citation of record.",
   "profile_repo": 1,
-  "submission_packages_prepared": 3,
+  "submission_packages_prepared": 6,
   "tools_public": 8,
   "total_repos": 28,
-  "venue_submitted_count": 0
+  "venue_submitted_count": 4
  },
  "status_vocabulary": {
   "manuscript-in-preparation": "A completed or near-completed manuscript not yet public. Count today: 0 — every completed manuscript is public.",
   "public": "Live on GitHub in the lab's publication format (README publication page, paper.md, SOURCES.md, paper.pdf, CC BY 4.0). Self-publication is NOT peer review.",
   "registered-negative": "A pre-registered study whose registered success criterion failed, published in full as a negative result.",
-  "venue_submitted": "True only if the manuscript has actually been submitted to a journal. False for every paper in this ledger: three submission packages have been prepared (see submission_package), and every one of them is marked PREP ONLY — nothing has been submitted, no account created, nothing uploaded."
+  "venue_submitted": "True only if the manuscript has actually been submitted to a journal. As of 2026-11-29 this is true for exactly four papers: lost-atlas and marmoset-two-rulers (Brain, Behavior and Evolution, 2026-11-27), eclipse-radius (reworked version, Journal for the History of Astronomy, 2026-11-25; earlier Solar Physics submission desk-rejected 2026-11-25) and lags-transcription-audit (Language Resources and Evaluation, 2026-11-20; amendment filed 2026-11-26). The other fifteen have not been submitted."
  },
  "tools": [
   {

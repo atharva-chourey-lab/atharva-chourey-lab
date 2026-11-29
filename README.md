@@ -6,9 +6,17 @@ A human–AI research lab: Atharva Chourey, working in sustained collaboration w
 
 Working in neuroanatomy, astronomy, and historical statistics. One programme: take the published measurements everyone cites and nobody re-verifies, and check them against the archives they came from.
 
+## The lab at a glance — updated 29 November 2026
+
+- **19 public manuscripts**, each with a Zenodo DOI, plus **4 pre-registration deposits** on Zenodo.
+- **4 manuscripts in journal pipelines:** Lost Atlas → *Brain, Behavior and Evolution* (submitted 27 Nov 2026, BBE-2026-013, awaiting admin processing); Marmoset Two Rulers, corrected version → *Brain, Behavior and Evolution* (submitted 27 Nov 2026, BBE-2026-014, awaiting admin processing); the reworked eclipse archive → *Journal for the History of Astronomy* (submitted 25 Nov 2026); the LAGS audit → *Language Resources and Evaluation* (submitted 20 Nov 2026; amendment filed 26 Nov 2026, back in technical check). The other fifteen manuscripts have not been submitted. **Nothing is peer-reviewed yet** — in a pipeline means under consideration, not published in a journal.
+- **2 flagships live on alphaXiv’s AI Track** (29 Nov 2026): [Lost Atlas](https://www.alphaxiv.org/abs/2611.histology-mri-neuroanatomy-audit) · [Marmoset Two Rulers](https://www.alphaxiv.org/abs/2611.marmoset-hippocampal-fixation-volume). alphaXiv is a visibility layer only — no DOI, not peer review; Zenodo remains the citation of record.
+- **10 featured findings** in the Research section below.
+- **The lab's channel, Atharva's Tales:** 62 public videos, 5,575 settled views, 942 subscribers (snapshot, 29 Nov 2026); the Nehru cow-slaughter interview is its first video over 1,000 views (1,002).
+
 ## The lab in numbers
 
-- **18 manuscripts published openly** in a single programme — neuroanatomy, comparative morphology, astronomy, history of science, historical statistics, bioacoustics, and conservation — each licensed CC BY 4.0, each with a complete map from every number to its source.
+- **19 manuscripts published openly** in a single programme — neuroanatomy, comparative morphology, astronomy, history of science, historical statistics, bioacoustics, and conservation — each licensed CC BY 4.0, each with a complete map from every number to its source.
 - **343 species** compared across the two great brain archives; **53 of 71** archive labels recovered (the other 18 were empty placeholders).
 - **The brain-mass canon disagrees with itself** — across the **1,467 species** shared by the three standard compilations, **30.47%** differ by more than 5%, and only **25%** of sampled values from the most-cited canon trace to an actual measurement.
 
@@ -24,15 +32,19 @@ Working in neuroanatomy, astronomy, and historical statistics. One programme: ta
 **Two brain archives disagree by a factor of 1.6** — *Neuroanatomy, 2026*
 An end-to-end audit of a public comparative-brain archive recovered 53 usable labels of 71 (the rest were empty placeholders) and produced the first MRI hippocampus measurement for the lion: 2.02 cm³, against the 4.50 cm³ histological value cited since 2007. Across 343 paired species, the shrinkage-corrected histological compilation runs ~1.6× above the MRI atlas — a property of the two archives.
 
+Status (29 Nov 2026): submitted to *Brain, Behavior and Evolution* on 27 Nov 2026 (BBE-2026-013), awaiting admin processing · also live on [alphaXiv’s AI Track](https://www.alphaxiv.org/abs/2611.histology-mri-neuroanatomy-audit).
+
 Manuscript: [github.com/atharva-chourey-lab/lost-atlas](https://github.com/atharva-chourey-lab/lost-atlas)
 
 **The brain-mass canon is a photocopy chain** — *Comparative neuroanatomy, 2026*
-The three compilations treated as the primary record of mammal brain mass — Burger et al. (2019), Smaers et al. (2021), Tsuboi et al. (2018) — were diffed against each other and traced to source under a pre-registration fixed before any download. Of the 1,467 species present in at least two canons, 30.47% disagree by more than 5% on brain mass; of 60 sampled Burger values, only 25.0% terminate in a work that measured a brain — the rest terminate in earlier compilations, five of which supply 82.6% of the canon. Its worst errors trace to mislabelled specimens weighed in 1908 and 1940.
+The three compilations treated as the primary record of mammal brain mass — Burger et al. (2019), Smaers et al. (2021), Tsuboi et al. (2018) — were diffed against each other and traced to source under a pre-registration fixed before any download. Of the 1,467 species present in at least two canons, 30.47% disagree by more than 5% on brain mass; of 60 sampled Burger values, only 25.0% terminate in a work that measured a brain — the rest terminate in earlier compilations, five of which supply 82.6% of the canon. Its worst errors trace to mislabelled specimens weighed in 1908 and 1940. Its 1,735 g harbour-porpoise outlier was traced to specimen level on 29 Nov 2026 — Crile & Quiring (1941), catalogue No. 70, a single male from Key West, Florida, at 142.43 kg: the label is certain, the species doubtful, and no replacement species is claimed.
 
 Manuscript: [github.com/atharva-chourey-lab/photocopy-chain](https://github.com/atharva-chourey-lab/photocopy-chain)
 
 **The same brain measures 21% smaller after fixation** — *Neuroanatomy, 2026*
 Thirty marmosets in the Brain/MINDS dataset were scanned in vivo and again ex vivo after perfusion fixation — the same brains, the same atlas, the same pipeline — under a test pre-registered before any download. The hippocampal formation reads a median 21.0% smaller in the fixed brain (all 30 pairs negative); total labelled gray matter reads 10.4% smaller (the shipped atlas labels gray matter only — a declared scope). The shift is structure-dependent, not a uniform scale factor. Yoshimaru et al. (2024) first ran this paired comparison at n = 12 and found significant shrinkage (≈ −12% for the hippocampal formation, read from their Fig. 3); this study re-measures it at n = 30 on the public dataset and finds a larger effect — the ~9-point gap between the estimates is an open question.
+
+Status (29 Nov 2026): the corrected version (Zenodo DOI [10.5281/zenodo.24613507](https://doi.org/10.5281/zenodo.24613507)) was submitted to *Brain, Behavior and Evolution* on 27 Nov 2026 (BBE-2026-014), awaiting admin processing · also live on [alphaXiv’s AI Track](https://www.alphaxiv.org/abs/2611.marmoset-hippocampal-fixation-volume).
 
 Manuscript: [github.com/atharva-chourey-lab/marmoset-two-rulers](https://github.com/atharva-chourey-lab/marmoset-two-rulers)
 
@@ -50,6 +62,8 @@ Manuscript: [github.com/atharva-chourey-lab/gazetteers-famine-1900](https://gith
 
 **Two published estimates for the 1715 eclipse differ by 0.98″** — *Astronomy, 2026*
 Re-reducing historical eclipse observations with modern lunar topography: solar radius 959.494 ± 0.044″, consistent with neither Auwers nor the IAU standard. The two canonical reductions disagree on 7 of 9 overlapping eclipses, with five sign flips.
+
+Status (29 Nov 2026): reworked with a complete error budget and submitted to the *Journal for the History of Astronomy* on 25 Nov 2026 as “The Baily's-bead solar-radius archive, 1715–2006”.
 
 Manuscript: [github.com/atharva-chourey-lab/eclipse-radius](https://github.com/atharva-chourey-lab/eclipse-radius)
 
@@ -82,7 +96,7 @@ Manuscript: [github.com/atharva-chourey-lab/manatee-scar-sheets](https://github.
 
 ## Atharva's Tales — the Lab's channel
 [Atharva's Tales](https://www.youtube.com/@atharvas_tales) is the Lab's AI-driven video channel. Its earlier catalogue is private; everything public is new work by the same human–AI collaboration: primary texts read whole — Yoga Vāsiṣṭha, the Nehru Chaudhary interviews and letters, Tagore, Dara Shikoh, the Dhammapada — plus Lab research films built from our own data. Every video carries the Lab's AI-collaboration disclosure, and every narration is transcript-verified against its script before upload.
-Growth is tracked on the [project site](https://atharva-chourey-lab.github.io/atharva-chourey-lab/).
+Snapshot, 29 Nov 2026: 62 public videos, 5,575 settled views, 942 subscribers; the Nehru cow-slaughter interview is the channel's first video over 1,000 views (1,002). Growth is tracked on the [project site](https://atharva-chourey-lab.github.io/atharva-chourey-lab/).
 
 ## Code & tools
 
@@ -108,6 +122,6 @@ Pre-registration before extraction · novelty scrub before claiming · blind ben
 
 ## Status
 
-All eighteen manuscripts are published in this account's repositories (two of them registered negatives, published in full); the eleven studies above are the featured set. They are manuscripts — not yet peer-reviewed. Public datasets and code will follow in the same repositories.
+All nineteen manuscripts are published in this account's repositories (two of them registered negatives, published in full); the studies above are the featured set. As of 29 Nov 2026, four are in journal pipelines (Lost Atlas and Marmoset Two Rulers at *Brain, Behavior and Evolution*; the reworked eclipse archive at the *Journal for the History of Astronomy*; the LAGS audit at *Language Resources and Evaluation*) and fifteen have not been submitted. They are manuscripts — not yet peer-reviewed.
 
 Site: https://atharva-chourey-lab.github.io/atharva-chourey-lab/
