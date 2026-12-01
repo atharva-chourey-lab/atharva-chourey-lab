@@ -114,6 +114,10 @@ Discovery tooling:
 - [research-tools](https://github.com/atharva-chourey-lab/research-tools) — relationship-hunting tooling: Pair Hunter, Custody Mapper, Citation Tracer
 - [mound-hunter](https://github.com/atharva-chourey-lab/mound-hunter) — DEM mound-detection tooling
 
+Systems:
+
+- [lab-gpu-llm](https://github.com/atharva-chourey-lab/lab-gpu-llm) — a GPU designed from scratch by the lab: systolic-array simulator, full software stack, and a 57,054-parameter LLM trained on it from scratch (loss 4.29 → 1.29, 450 steps, 229.5 s; 1 Dec 2026). Sub-$300 FPGA version next
+
 Licences: code is MIT-licensed; the manuscripts are CC BY 4.0.
 
 ## Method

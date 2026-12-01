@@ -139,8 +139,8 @@
   }
  ],
  "framing": "Independent research lab. A human–AI collaboration: Atharva Chourey works with Lapis (Muse), an AI research partner; all results are framed as the collaboration's.",
- "generated": "2026-11-29",
- "generated_by": "Site-update build, 2026-11-29: journal-pipeline statuses synced to the Publication Tracker — lost-atlas and marmoset-two-rulers submitted to Brain, Behavior and Evolution 2026-11-27 (BBE-2026-013 / BBE-2026-014, awaiting admin processing); eclipse-radius reworked version submitted to Journal for the History of Astronomy 2026-11-25 (earlier Solar Physics submission desk-rejected 2026-11-25); lags-transcription-audit amendment filed 2026-11-26, back in technical check. Both brain flagships posted live on alphaXiv's AI Track 2026-11-29 (visibility layer; Zenodo remains citation of record). Channel snapshot updated to 2026-11-29 (62 public videos, 5,575 settled views, 942 subscribers; source GROWTH.md). Org totals re-verified live during this build (gh repo list atharva-chourey-lab, 2026-11-29): 28 public repos = 19 manuscript repos + 8 tool/code repos + 1 profile/dashboard repo, matching this ledger. Previous: Site-update build, 2026-11-18 (second update): occupancy-second-arm and gyushi-zombie-audit (registered negative) manuscripts published; research-tools code repo published; Goldmine Hunter campaign record extended through Campaign 16 (no new gold; mammal registry exhausted 50/50; tally 3 GOLD / 0 DIAMOND); all counts computed from the live GitHub org (gh repo list atharva-chourey-lab = 27 repos) and the source files, not estimated. Previous: the 2026-11-18 first site-update build (photocopy-chain, fonozoo-reidentification, manatee-scar-sheets; org 24 repos / 16 manuscripts), the consolidation build 2026-11-17 and the 2026-11-17 evening build.",
+ "generated": "2026-12-01",
+ "generated_by": "Site-update build, 2026-12-01: lab-gpu-llm code repo published and added to the dashboard (Lab GPU section with final graph) and to Tools; org totals re-verified live (gh repo list atharva-chourey-lab): 29 public repos = 19 manuscript repos + 9 tool/code repos + 1 profile/dashboard repo. Previous: Site-update build, 2026-11-29: journal-pipeline statuses synced to the Publication Tracker — lost-atlas and marmoset-two-rulers submitted to Brain, Behavior and Evolution 2026-11-27 (BBE-2026-013 / BBE-2026-014, awaiting admin processing); eclipse-radius reworked version submitted to Journal for the History of Astronomy 2026-11-25 (earlier Solar Physics submission desk-rejected 2026-11-25); lags-transcription-audit amendment filed 2026-11-26, back in technical check. Both brain flagships posted live on alphaXiv's AI Track 2026-11-29 (visibility layer; Zenodo remains citation of record). Channel snapshot updated to 2026-11-29 (62 public videos, 5,575 settled views, 942 subscribers; source GROWTH.md). Org totals re-verified live during this build (gh repo list atharva-chourey-lab, 2026-11-29): 28 public repos = 19 manuscript repos + 8 tool/code repos + 1 profile/dashboard repo, matching this ledger. Previous: Site-update build, 2026-11-18 (second update): occupancy-second-arm and gyushi-zombie-audit (registered negative) manuscripts published; research-tools code repo published; Goldmine Hunter campaign record extended through Campaign 16 (no new gold; mammal registry exhausted 50/50; tally 3 GOLD / 0 DIAMOND); all counts computed from the live GitHub org (gh repo list atharva-chourey-lab = 27 repos) and the source files, not estimated. Previous: the 2026-11-18 first site-update build (photocopy-chain, fonozoo-reidentification, manatee-scar-sheets; org 24 repos / 16 manuscripts), the consolidation build 2026-11-17 and the 2026-11-17 evening build.",
  "lab": "Atharva Chourey Lab",
  "org": "atharva-chourey-lab",
  "org_url": "https://github.com/atharva-chourey-lab",
@@ -571,8 +571,8 @@
   "preprints_note": "All 19 manuscripts are public preprints (GitHub + Zenodo DOIs). As of 2026-11-29, four are submitted to journals and in their pipelines (lost-atlas BBE-2026-013 and marmoset-two-rulers BBE-2026-014 at Brain, Behavior and Evolution; eclipse-radius, reworked, at Journal for the History of Astronomy; lags-transcription-audit at Language Resources and Evaluation, amendment filed 2026-11-26). None is peer-reviewed yet. The two brain flagships are also live on alphaXiv's AI Track — a visibility layer with no DOI; Zenodo remains the citation of record.",
   "profile_repo": 1,
   "submission_packages_prepared": 6,
-  "tools_public": 8,
-  "total_repos": 28,
+  "tools_public": 9,
+  "total_repos": 29,
   "venue_submitted_count": 4
  },
  "status_vocabulary": {
@@ -622,6 +622,12 @@
    "description": "Three relationship-hunting tools above Goldmine Hunter: Pair Hunter (scores never-joined dataset pairs on overlap, ruler independence, falsifiability, predicted join yield; version x version mode), Custody Mapper (medium/custody gate - a post-probe gate, per its own first campaign), Citation Tracer (walks cited numbers to primary sources; zombie / corrupt / misattributed verdicts). Calibrated before campaigning (Pair 4/4, Custody 3/3, Tracer 5/5); first campaigns PAIR-1 / CUSTODY-1 / TRACE-1 published in the repo. MIT (code).",
    "repo": "research-tools",
    "url": "https://github.com/atharva-chourey-lab/research-tools"
+  },
+  {
+   "added": "2026-12-01",
+   "description": "A GPU designed from scratch by the lab: systolic-array GPU simulator (8x8 tiles, cycle/MAC/FLOP/SRAM counters), full software stack, and a 57,054-param char transformer trained on it from scratch — 450 steps, 229.5 s, loss 4.2867 → 1.2934, 179,550 kernel launches, 118.6B FLOPs. v0 is a simulator, not silicon; FPGA v1 (Tang Nano 20K class, <$300 programme) next. Sweet spot: train ~2M params on-device, run ~33M int8 for inference. Question → verified result in 25 min 25 sec (repo WORKING_PATTERN.md).",
+   "repo": "lab-gpu-llm",
+   "url": "https://github.com/atharva-chourey-lab/lab-gpu-llm"
   }
  ]
 }

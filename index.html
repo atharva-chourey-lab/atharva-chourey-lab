@@ -345,6 +345,23 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:18px;color:v
 <p><strong>Growth snapshot — 29 Nov 2026:</strong> 5,575 settled views, 942 subscribers, 62 public videos. The Nehru-on-cow-slaughter interview is the channel's first video over 1,000 views (1,002 settled views); Cigarettes &amp; Meat next (809). Snapshots are dated reads, not live counters.</p>
 <p><a href="https://www.youtube.com/@atharvas_tales">Watch on YouTube →</a></p></div>
 
+<h2 class="sec">Lab GPU — a GPU of our own, and an LLM trained on it</h2>
+<p class="sec-dek">On 1 Dec 2026 the lab designed a GPU from scratch — a systolic-array accelerator built for LLM work, with no graphics pipeline — wrote all of its software, and trained a language model on it from scratch. Version 0 is a cycle-counted simulator; the same design, same kernel API and same counters go onto a sub-$300 FPGA board next.</p>
+
+<div class="strip">
+  <div class="mini-card"><b>57,054</b><span><strong>Parameters</strong> in the character-level transformer trained from scratch on Lab GPU — every forward and gradient matmul a systolic-array kernel launch, hand-written backprop, no framework, no Nvidia GPU.</span></div>
+  <div class="mini-card"><b>4.29 → 1.29</b><span><strong>Training loss</strong> over 450 steps — perplexity 72.7 → 3.6 — on a ~16,000-character corpus (vocab 30). Generated text in the repo's <i>sample_output.txt</i>.</span></div>
+  <div class="mini-card"><b>229.5 s</b><span><strong>The full training run:</strong> 179,550 kernel launches, 1.086 billion systolic cycles, 118.6 billion FLOPs — counted by the GPU design itself.</span></div>
+  <div class="mini-card"><b>25 min 25 s</b><span><strong>Question → verified result:</strong> from "how much investment does a GPU from scratch need?" (12:51 PST) to the trained, generating model (13:16 PST), 1 Dec 2026 — timestamps in the repo's working-pattern record.</span></div>
+  <div class="mini-card"><b>&lt;$300</b><span><strong>The programme's hardware budget:</strong> $0 for the simulator that is the architecture; a Tang Nano 20K-class FPGA board (~$60–150) for v1 in hardware. Fabricating silicon is the expensive step, and it is a later, staged decision.</span></div>
+  <div class="mini-card"><b>~2M / ~33M</b><span><strong>The sweet spot, fixed before building:</strong> train ~2M parameters fully on our own GPU; run ~33M parameters (int8) for inference — the largest targets whose arithmetic fits a small array in hours, not weeks.</span></div>
+</div>
+
+<div class="panel take"><h2>The build, and its limits</h2>
+<p>Lab GPU v0 is an 8×8 weight-stationary systolic array with vector units for the elementwise tail (softmax, layernorm, GELU) and an explicit three-level memory model — no caches, kernels stage tiles into SRAM. Two backprop bugs (attention heads stacked on the wrong axis; the wrong triangle zeroed in the score gradient) were invisible until the loss curve plateaued; the curve is how they were caught, and the final run fell cleanly to 1.29. <strong>Honest limits:</strong> this is a simulator — numpy evaluates each systolic step, so step structure, tiling and cycle counts are the hardware design's, but wall-clock speed is the host CPU's. The model is tiny, and the claim is scoped to exactly what the code and logs show: <i>our GPU design, our software stack, our LLM, trained and generating.</i></p>
+<img src="assets/lab_gpu_graphs.png" alt="Lab GPU final run graphs: loss 4.29 to 1.29 over 450 steps, gradient norm, perplexity 72.7 to 3.6, GPU process totals (179,550 kernel launches, 118.6B FLOPs) and throughput" style="width:100%;border-radius:14px;margin-top:10px">
+<p><a href="https://github.com/atharva-chourey-lab/lab-gpu-llm">Code, logs, trained weights and the working-pattern record →</a></p></div>
+
 <div class="panel big"><h2>The big picture</h2><p>Valuable new knowledge can emerge from data scientists have already collected — when it is re-measured, re-analysed, and carefully checked.</p></div>
 
 <div class="panel take"><h2>Key takeaways</h2><ul>
@@ -489,6 +506,10 @@ Attribution: Brain Catalogue — Santin, Herbin &amp; Toro (2016), Zenodo record
 <li><a href="https://github.com/atharva-chourey-lab/goldmine-hunter">goldmine-hunter</a><span>Dataset-discovery tooling — finding stranded, unintegrated data that can still yield high-value findings.</span></li>
 <li><a href="https://github.com/atharva-chourey-lab/research-tools">research-tools</a><span>Relationship-hunting tooling above Goldmine Hunter — Pair Hunter (never-joined dataset pairs), Custody Mapper (medium/custody gates), Citation Tracer (cited numbers walked back to primary sources). Calibrated before campaigning; first campaign records in the repo.</span></li>
 <li><a href="https://github.com/atharva-chourey-lab/mound-hunter">mound-hunter</a><span>DEM mound-detection tooling — searching elevation data for candidate archaeological mounds.</span></li>
+</ul>
+<p class="code-group">Systems</p>
+<ul class="code">
+<li><a href="https://github.com/atharva-chourey-lab/lab-gpu-llm">lab-gpu-llm</a><span>A GPU designed from scratch by the lab — systolic-array simulator, full software stack, and a 57,054-parameter LLM trained on it from scratch (loss 4.29 → 1.29, 450 steps, 229.5 s). Sub-$300 FPGA version next; programme target: train ~2M params, infer ~33M int8.</span></li>
 </ul>
 <p class="licence">Licences: code is MIT-licensed; the manuscripts are CC BY 4.0. The brain MRI assets in the explorer above are Brain Catalogue data under CC BY-NC 4.0, as attributed there.</p>
 
